@@ -1,6 +1,7 @@
 # Projects
 ## Analysis of RNA-seq profiles of treatment and control groups
-### Data Source: https://github.com/Genome-Analysis-Tutorials-2017/project/rseq_data
+### Data Source: 
+https://github.com/Genome-Analysis-Tutorials-2017/project/rseq_data
 ### Tasks:
 1.	Perform data analysis including quality control, preprocessing, and normalization. 
 2.	Identify differentially expressed genes by genetic perturbation (compare the groups of Control, wild-type, and mutant-type).
